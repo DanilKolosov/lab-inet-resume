@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Резюме студента Колосова Д. С. группы 25ИП3б</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #EEEEEC;
+            color: #333333;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        main {
+            max-width: 860px;
+            margin: 32px auto;
+            padding: 40px;
+            background-color: #FFFFFF;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 32px;
+            padding-bottom: 32px;
+            border-bottom: 2px solid #234567;
+        }
+
+        h1 {
+            font-size: 32px;
+            line-height: 1.2;
+            color: #222222;
+            margin: 12px 0;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: normal;
+            color: #234567;
+            margin: 0 0 12px;
+        }
+
+        p {
+            margin: 8px 0;
+        }
+
+        .label {
+            font-size: 14px;
+            color: #777777;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #555555;
+            margin-bottom: 24px;
+        }
+
+        img {
+            width: 200px;
+            height: auto;
+            border: 1px solid #CCCCCC;
+            flex-shrink: 0;
+        }
+
+        section {
+            border-bottom: 1px solid #DDDDDD;
+            padding: 24px 0;
+        }
+
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 4px 0;
+        }
+
+        footer {
+            padding-top: 20px;
+            font-size: 14px;
+            color: #777777;
+        }
+
+        @media (max-width: 650px) {
+            main {
+                margin: 0;
+                padding: 24px;
+            }
+
+            header {
+                flex-direction: column-reverse;
+                align-items: flex-start;
+            }
+
+            .columns {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <div>
+                <p class="label">Персональное резюме</p>
+
+                <h1>Колосов Данил Сергеевич</h1>
+
+                <p class="subtitle">
+                    Разработчик, видеомонтажёр, студент
+                </p>
+
+                <p><b>Учебная группа:</b> 25ИП3б</p>
+                <p><b>Период обучения:</b> 2025–2029</p>
+            </div>
+
+            <img src="photo.jpg"
+                 alt="Фотография студента"
+                 width="200" height="250">
+        </header>
+
+        <section>
+            <h2>О себе</h2>
+            <p>
+                Занимаюсь программированием, видеомонтажом
+                и дизайном. Интересуюсь разработкой компьютерных
+                игр и современными технологиями.
+            </p>
+        </section>
+
+        <section>
+            <h2>Образование</h2>
+            <p><b>2025–2029 гг.</b></p>
+
+            <p>
+                Пензенский государственный технологический
+                университет.
+            </p>
+
+            <p>Высшее образование в процессе получения.</p>
+        </section>
+
+        <div class="columns">
+            <section>
+                <h2>Профессиональные навыки</h2>
+                <ul>
+                    <li>Программирование на Python и C#</li>
+                    <li>3D-моделирование в Blender</li>
+                    <li>Видеомонтаж в DaVinci Resolve</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Проекты</h2>
+                <ul>
+                    <li>Разработка компьютерной игры</li>
+                    <li>Автоматизация видеомонтажа</li>
+                    <li>Создание трёхмерных моделей</li>
+                </ul>
+            </section>
+        </div>
+
+        <div class="columns">
+            <section>
+                <h2>Иностранные языки</h2>
+                <p>Английский язык — базовый уровень.</p>
+            </section>
+
+            <section>
+                <h2>Увлечения</h2>
+                <p>Видеомонтаж, дизайн, компьютерные игры.</p>
+            </section>
+        </div>
+
+        <footer>
+            Учебное резюме, 2026 год.
+        </footer>
+    </main>
+</body>
+</html>
